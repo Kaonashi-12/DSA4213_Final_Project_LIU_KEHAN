@@ -1,0 +1,7 @@
+﻿Percentile,Stage 1 (Retriever),Stage 2 (Reranked),Improvement,Description
+P25,1.0,1.0,+0.0,25% of queries have rank ≤ this value
+P50,2.0,1.0,+1.0,50% of queries have rank ≤ this value
+P75,15.0,2.0,+13.0,75% of queries have rank ≤ this value
+P90,51.0,51.0,+0.0,90% of queries have rank ≤ this value
+P95,51.0,51.0,+0.0,95% of queries have rank ≤ this value
+P99,51.0,51.0,+0.0,99% of queries have rank ≤ this value
