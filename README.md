@@ -1,6 +1,7 @@
 # A Domain-Adaptive RAG Framework for Scientific Literature
 
 A two-stage retrieval system for academic paper search, combining bi-encoder retrieval with cross-encoder reranking and RAG-based question answering.
+Final project for DSA4213 Natural Language Processing for Data Science.
 
 ## Project Overview
 
